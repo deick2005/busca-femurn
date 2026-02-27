@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Busca FEMURN</title>
+<style>
+body{font-family:Arial;text-align:center;margin-top:100px;background:#f2f2f2}
+input{padding:10px;width:300px}
+button{padding:10px 20px;background:#0070f3;color:white;border:none;border-radius:5px}
+</style>
+</head>
+
+<body>
+
+<h1>🔎 Busca Diário FEMURN</h1>
+
+<input id="busca" placeholder="Digite palavra-chave">
+
+<br><br>
+
+<button onclick="pesquisar()">Pesquisar</button>
+
+<script>
+
+function pesquisar(){
+
+let termo=document.getElementById("busca").value
+
+let url="https://www.diariomunicipal.com.br/femurn/pesquisar?busca_avancada%5Btexto%5D="+termo
+
+window.open(url)
+
+}
+
+</script>
+
+</body>
+</html>
